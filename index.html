@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>低碳食譜製作網頁</title>
+  <meta name="description" content="整合低碳飲食原則與早餐、午餐、晚餐食譜建議的單頁網站。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">低碳食譜</div>
+      <div class="nav-links">
+        <a href="#principles">低碳原則</a>
+        <a href="#recipes">三餐食譜</a>
+        <a href="#game">互動遊戲</a>
+        <a href="#tips">製作重點</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">愛護地球 × 守護健康</p>
+      <h1>低碳食譜製作指南</h1>
+      <p class="hero-text">
+        依據你提供的低碳飲食資料，整理出一個容易理解、容易實作的網頁版本，
+        協助使用者快速掌握低碳飲食概念、選材方向與三餐搭配。
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#game">開始挑戰</a>
+        <a class="button secondary" href="#recipes">查看食譜</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="principles" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">核心觀念</p>
+        <h2>低碳飲食的三大重點</h2>
+      </div>
+      <div class="card-grid three">
+        <article class="card">
+          <h3>挑當季、多蔬果</h3>
+          <p>優先選擇當季、在地、新鮮蔬果，增加膳食纖維、維生素與礦物質攝取，同時減少冷藏與長途運輸造成的碳排放。</p>
+        </article>
+        <article class="card">
+          <h3>少加工、選原型</h3>
+          <p>降低精製糖、精製澱粉與高加工食品比例，改以蛋、魚、豆類、雞肉與天然蔬菜作為日常主要食材。</p>
+        </article>
+        <article class="card">
+          <h3>吃適量、重均衡</h3>
+          <p>低碳不等於完全不吃碳水，而是控制份量、提高蛋白質與好油脂比例，讓能量更穩定、飽足感更持久。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">快速理解</p>
+        <h2>低碳餐盤怎麼組？</h2>
+      </div>
+      <div class="plate-layout">
+        <div class="plate-box"><span>50%</span><strong>低碳蔬菜</strong><p>花椰菜、葉菜、秋葵、甜豆莢、番茄、絲瓜</p></div>
+        <div class="plate-box"><span>25%</span><strong>優質蛋白</strong><p>雞胸肉、魚類、蛋、豆製品、毛豆</p></div>
+        <div class="plate-box"><span>25%</span><strong>彈性碳水</strong><p>地瓜、少量全穀類，避免白飯白麵過量</p></div>
+      </div>
+    </section>
+
+    <section id="recipes" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">三餐示範</p>
+        <h2>低碳食譜菜單</h2>
+      </div>
+
+      <div class="recipe-tabs">
+        <button class="tab active" data-tab="breakfast">早餐</button>
+        <button class="tab" data-tab="lunch">午餐</button>
+        <button class="tab" data-tab="dinner">晚餐</button>
+      </div>
+
+      <div class="tab-panels">
+        <section class="tab-panel active" id="breakfast">
+          <div class="recipe-grid">
+            <article class="recipe-card">
+              <h3>水煮蛋 × 蔬菜沙拉 × 黑咖啡</h3>
+              <ul>
+                <li>蛋白質：2 顆水煮蛋</li>
+                <li>蔬菜：綠葉生菜、小番茄、黃瓜</li>
+                <li>飲品：無糖黑咖啡或溫水</li>
+              </ul>
+              <p>適合忙碌早晨，能快速補足蛋白質並避免高糖早餐造成血糖波動。</p>
+            </article>
+            <article class="recipe-card">
+              <h3>酪梨毛豆沙拉碗</h3>
+              <ul>
+                <li>酪梨 1/2 顆</li>
+                <li>毛豆仁 1 份</li>
+                <li>綜合生菜與少量堅果</li>
+              </ul>
+              <p>用酪梨提供好脂肪，毛豆補足植物性蛋白，是清爽又有飽足感的低碳早餐。</p>
+            </article>
+            <article class="recipe-card">
+              <h3>少量地瓜 × 水煮蛋 × 堅果</h3>
+              <ul>
+                <li>小份地瓜 1 份</li>
+                <li>水煮蛋 2 顆</li>
+                <li>無調味堅果少量</li>
+              </ul>
+              <p>適合低碳入門者，以少量天然碳水搭配蛋白質，延長能量穩定時間。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="lunch">
+          <div class="recipe-grid">
+            <article class="recipe-card">
+              <h3>煎雞胸肉沙拉</h3>
+              <ul>
+                <li>雞胸肉 1 片</li>
+                <li>大量綜合生菜</li>
+                <li>橄欖油與黑胡椒簡單調味</li>
+              </ul>
+              <p>高蛋白、低負擔，適合工作日中午食用，避免下午昏沉與過早飢餓。</p>
+            </article>
+            <article class="recipe-card">
+              <h3>烤鮭魚 × 蒸綠花椰</h3>
+              <ul>
+                <li>鮭魚 1 份</li>
+                <li>綠花椰菜 1 大碗</li>
+                <li>可搭配少量菇類</li>
+              </ul>
+              <p>鮭魚提供優質脂肪酸，花椰菜增加纖維與飽足感，是營養密度高的經典搭配。</p>
+            </article>
+            <article class="recipe-card">
+              <h3>舒肥雞胸 × 秋葵甜豆盤</h3>
+              <ul>
+                <li>雞胸肉切片</li>
+                <li>秋葵、甜豆莢汆燙</li>
+                <li>搭配檸檬汁或橄欖油</li>
+              </ul>
+              <p>兼顧方便與均衡，適合外食族或備餐族快速完成一份低碳午餐。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="dinner">
+          <div class="recipe-grid">
+            <article class="recipe-card">
+              <h3>清蒸魚 × 炒青菜</h3>
+              <ul>
+                <li>白肉魚 1 份</li>
+                <li>青江菜或菠菜 1 碗</li>
+                <li>少鹽、少油調味</li>
+              </ul>
+              <p>晚餐以清爽、好消化為主，有助於減少腸胃負擔並提升睡眠品質。</p>
+            </article>
+            <article class="recipe-card">
+              <h3>雞胸肉捲 × 蒸時蔬</h3>
+              <ul>
+                <li>雞胸肉 1 份</li>
+                <li>花椰菜、櫛瓜、菇類</li>
+                <li>可搭配少量溫湯</li>
+              </ul>
+              <p>提高蛋白質比例並控制夜間碳水攝取，是穩定又實用的晚餐設計。</p>
+            </article>
+            <article class="recipe-card">
+              <h3>生菜沙拉 × 蛋白質配菜</h3>
+              <ul>
+                <li>大量生菜</li>
+                <li>水煮蛋、豆腐或魚肉</li>
+                <li>避免高糖醬料</li>
+              </ul>
+              <p>若晚間食慾不高，可用簡單沙拉搭配蛋白質，保持清爽又不失均衡。</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="game" class="section game-section">
+      <div class="section-heading">
+        <p class="eyebrow">邊玩邊學</p>
+        <h2>低碳飲食互動挑戰</h2>
+        <p class="hero-text">回答 5 題小測驗，學會分辨低碳原則、聰明選材與健康減碳做法。</p>
+      </div>
+
+      <div class="game-shell">
+        <aside class="game-status card">
+          <p class="status-label">學習進度</p>
+          <div class="status-number"><span id="current-question">1</span> / <span id="total-questions">5</span></div>
+          <p class="status-score">目前分數：<strong id="score">0</strong></p>
+          <div class="progress-bar" aria-hidden="true">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <button id="restart-game" class="button secondary full-width" type="button">重新開始</button>
+        </aside>
+
+        <div class="game-card card">
+          <p class="quiz-tag">低碳知識問答</p>
+          <h3 id="question-text">題目載入中...</h3>
+          <div id="answer-options" class="answer-options"></div>
+          <div id="feedback" class="feedback" aria-live="polite"></div>
+          <div class="game-actions">
+            <button id="next-question" class="button primary" type="button" disabled>下一題</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips" class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">實作提醒</p>
+        <h2>製作低碳食譜時要注意什麼？</h2>
+      </div>
+      <div class="tips-list">
+        <article class="tip-item">
+          <h3>1. 先決定蛋白質主角</h3>
+          <p>每一餐先選定雞肉、魚、蛋或豆類，再向外搭配蔬菜與少量碳水，餐盤更容易穩定。</p>
+        </article>
+        <article class="tip-item">
+          <h3>2. 用蔬菜撐起份量感</h3>
+          <p>花椰菜、葉菜、番茄、秋葵等低碳蔬菜可增加體積與纖維，幫助延長飽足感。</p>
+        </article>
+        <article class="tip-item">
+          <h3>3. 控制加工與含糖調味</h3>
+          <p>避免蜜餞、含糖飲料、厚重醬料與高加工食品，減少不必要糖分、鈉與碳排。</p>
+        </article>
+        <article class="tip-item">
+          <h3>4. 保留彈性，不必極端</h3>
+          <p>低碳飲食重點在結構調整，不需要完全拒絕碳水。少量地瓜或全穀類能讓飲食更容易長期執行。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>本頁內容依據你提供的低碳飲食資料整理，重點結合健康、均衡與減碳概念。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
